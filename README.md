@@ -2,8 +2,6 @@
 
 Backup of my NixOS installation and personal desktop configuration.
 
-<img width="640" height="277" alt="image" src="https://github.com/user-attachments/assets/854225ea-38bb-4cd2-8911-4a78349e0a9f" />
-<img width="640" height="277" alt="image" src="https://github.com/user-attachments/assets/f73c3a94-7bd0-4cea-84f2-783b35104330" />
 <img width="829" height="348" alt="image" src="https://github.com/user-attachments/assets/63240f85-2b92-4579-b192-d9d9a342446e" />
 
 

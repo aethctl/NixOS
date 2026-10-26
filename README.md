@@ -9,6 +9,7 @@ Backup of my NixOS installation and personal desktop configuration.
 
 Includes:
 - /etc/nixos/configuration.nix
+- /etc/nixos/hardware-configuration.nix
 - /etc/nixos/flake.nix
 - /etc/nixos/flake.lock
-- 
+- ~/.config/fastfetch

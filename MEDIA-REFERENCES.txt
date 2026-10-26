@@ -1,0 +1,13 @@
+Additional media copied from referenced paths:
+(none)
+
+Media references that could not be statically resolved:
+$HOME/.local/share/ryoku/assets/brand/logo-mark-v2.png
+$HOME/Projects/Ryoku-on-NixOS/ryoku/assets/brand/logo-mark-v2.png
+$here/logo-mark-v2-ornament.png
+/usr/share/ryoku/assets/brand/logo-mark-v2.png
+artwork.png
+assets/artwork.png
+logo-mark-v2-ornament.png
+
+Review unresolved/dynamically generated asset paths before uploading.

@@ -1,0 +1,105 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+
+  "logo": {
+    "type": "small",
+    "color": {
+      "1": "#d98768",
+      "2": "#a85d43",
+      "3": "#74402f"
+    },
+    "padding": {
+      "right": 3
+    }
+  },
+
+  "display": {
+    "separator": "  ",
+    "disableLinewrap": true,
+    "color": {
+      "keys": "#d98768",
+      "title": "#f2e9dc",
+      "output": "#c4bdb0",
+      "separator": "#5f5a52"
+    },
+    "key": {
+      "width": 10
+    }
+  },
+
+  "modules": [
+    {
+      "type": "custom",
+      "format": "間  MA / RYOKU",
+      "outputColor": "#f2e9dc"
+    },
+    {
+      "type": "separator",
+      "string": "────────────────────────────"
+    },
+    {
+      "type": "os",
+      "key": "OS"
+    },
+    {
+      "type": "kernel",
+      "key": "Kernel"
+    },
+    {
+      "type": "uptime",
+      "key": "Uptime"
+    },
+    {
+      "type": "shell",
+      "key": "Shell"
+    },
+    {
+      "type": "wm",
+      "key": "WM"
+    },
+    {
+      "type": "terminal",
+      "key": "Terminal"
+    },
+    {
+      "type": "separator",
+      "string": "────────────────────────────"
+    },
+    {
+      "type": "display",
+      "key": "Display"
+    },
+    {
+      "type": "cpu",
+      "key": "CPU"
+    },
+    {
+      "type": "gpu",
+      "key": "GPU"
+    },
+    {
+      "type": "memory",
+      "key": "Memory"
+    },
+    {
+      "type": "disk",
+      "key": "Disk",
+      "folders": "/"
+    },
+    {
+      "type": "separator",
+      "string": "────────────────────────────"
+    },
+    {
+      "type": "command",
+      "key": "Playing",
+      "text": "playerctl metadata --format '{{artist}} — {{title}}' 2>/dev/null || printf 'quiet'"
+    },
+    {
+      "type": "command",
+      "key": "Time",
+      "text": "date '+%H:%M  %A, %d %B'"
+    }
+  ]
+}
+

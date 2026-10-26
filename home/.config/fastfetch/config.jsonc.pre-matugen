@@ -1,0 +1,143 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "builtin"
+  },
+  "display": {
+    "color": {
+      "keys": "blue",
+      "title": "magenta"
+    },
+    "separator": "  "
+  },
+  "modules": [
+    {
+      "format": "\u001b[34m■\u001b[0m \u001b[90m nixos\u001b[0m",
+      "type": "custom"
+    },
+    {
+      "string": "────────────────────────────",
+      "type": "separator"
+    },
+    {
+      "key": "\u001b[34mOS        \u001b[0m",
+      "type": "os"
+    },
+    {
+      "key": "\u001b[34mVersion   \u001b[0m",
+      "text": "nixos-version",
+      "type": "command"
+    },
+    {
+      "key": "\u001b[34mKernel    \u001b[0m",
+      "type": "kernel"
+    },
+    {
+      "key": "\u001b[34mUptime    \u001b[0m",
+      "type": "uptime"
+    },
+    {
+      "key": "\u001b[34mShell     \u001b[0m",
+      "type": "shell"
+    },
+    {
+      "key": "\u001b[34mWM        \u001b[0m",
+      "type": "wm"
+    },
+    {
+      "key": "\u001b[34mTerminal  \u001b[0m",
+      "type": "terminal"
+    },
+    {
+      "string": "────────────────────────────",
+      "type": "separator"
+    },
+    {
+      "key": "\u001b[32mDisplay   \u001b[0m",
+      "text": "printf '2560x1440p @ 200Hz'",
+      "type": "command"
+    },
+    {
+      "key": "\u001b[32mMonitor   \u001b[0m",
+      "text": "hyprctl monitors | awk '/Monitor/ {m=$2} /focused: yes/ {print m; exit}'",
+      "type": "command"
+    },
+    {
+      "key": "\u001b[32mSession   \u001b[0m",
+      "text": "printf \"${XDG_SESSION_TYPE:-unknown} / ${XDG_CURRENT_DESKTOP:-unknown}\"",
+      "type": "command"
+    },
+    {
+      "string": "────────────────────────────",
+      "type": "separator"
+    },
+    {
+      "key": "\u001b[36mCPU       \u001b[0m",
+      "type": "cpu"
+    },
+    {
+      "key": "\u001b[36mGPU       \u001b[0m",
+      "type": "gpu"
+    },
+    {
+      "key": "\u001b[36mDriver    \u001b[0m",
+      "text": "nvidia-smi --query-gpu=driver_version --format=csv,noheader 2\u003e/dev/null || printf 'unknown'",
+      "type": "command"
+    },
+    {
+      "key": "\u001b[36mVRAM      \u001b[0m",
+      "text": "nvidia-smi --query-gpu=memory.used,memory.total --format=csv,noheader,nounits 2\u003e/dev/null | awk -F ', ' '{printf $1 \" MiB / \" $2 \" MiB\"}' || printf 'unknown'",
+      "type": "command"
+    },
+    {
+      "key": "\u001b[36mRAM       \u001b[0m",
+      "type": "memory"
+    },
+    {
+      "string": "────────────────────────────",
+      "type": "separator"
+    },
+    {
+      "folders": "/",
+      "key": "\u001b[33mRoot      \u001b[0m",
+      "type": "disk"
+    },
+    {
+      "key": "\u001b[33mHDD       \u001b[0m",
+      "text": "df -h /mnt/HDD1 2\u003e/dev/null | awk 'NR==2 {print $3 \" / \" $2 \" (\" $5 \")\"}' || printf 'not mounted'",
+      "type": "command"
+    },
+    {
+      "key": "\u001b[33mPkgs      \u001b[0m",
+      "type": "packages"
+    },
+    {
+      "key": "\u001b[33mGen       \u001b[0m",
+      "text": "readlink /run/current-system | sed -E 's/.*nixos-system-[^-]+-//' | cut -d. -f1-3",
+      "type": "command"
+    },
+    {
+      "string": "────────────────────────────",
+      "type": "separator"
+    },
+    {
+      "key": "\u001b[31mLocal IP  \u001b[0m",
+      "type": "localip"
+    },
+    {
+      "key": "\u001b[31mAudio     \u001b[0m",
+      "text": "wpctl status | awk '/\\*.*Audio\\/Sink/ {sub(/.*\\. /, \"\"); print; exit}' || printf 'PipeWire'",
+      "type": "command"
+    },
+    {
+      "key": "\u001b[31mPlaying   \u001b[0m",
+      "text": "playerctl metadata --format '{{artist}} - {{title}}' 2\u003e/dev/null || printf 'idle'",
+      "type": "command"
+    },
+    {
+      "key": "\u001b[31mTime      \u001b[0m",
+      "text": "date '+%H:%M • %A, %d/%m'",
+      "type": "command"
+    }
+  ]
+}

@@ -7,8 +7,8 @@ Backup of my NixOS installation and personal desktop configuration.
 
 
 ## Contains
- etc/nixos/config.nix
- etc/nixos/hardware-config.nix
+ --> etc/nixos/config.nix
+ --> etc/nixos/hardware-config.nix
  etc/nixos/flake.nix
  etc/nixos/flake.lock
  

@@ -7,18 +7,18 @@ Backup of my NixOS installation and personal desktop configuration.
 
 
 ## Contains
-- etc/nixos/config.nix
-- etc/nixos/hardware-config.nix
-- etc/nixos/flake.nix
-- etc/nixos/flake.lock
+ etc/nixos/config.nix
+ etc/nixos/hardware-config.nix
+ etc/nixos/flake.nix
+ etc/nixos/flake.lock
  
-- ~/.config/niri/	
-- ~/.config/kitty/	
-- ~/.config/fish/	
-- ~/.config/starship.toml	
-- ~/.config/fastfetch/	
-- ~/.config/waybar/	
-- ~/.local/bin/	
-- ~/.local/share/ryoku/fastfetch/	
-- ~/.local/share/ryoku/assets/brand/
-- ~/Downloads/third-character.gif	
+ ~/.config/niri/	
+ ~/.config/kitty/	
+ ~/.config/fish/	
+ ~/.config/starship.toml	
+ ~/.config/fastfetch/	
+ ~/.config/waybar/	
+ ~/.local/bin/	
+ ~/.local/share/ryoku/fastfetch/	
+ ~/.local/share/ryoku/assets/brand/
+ ~/Downloads/third-character.gif	

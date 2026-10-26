@@ -3,8 +3,9 @@
 Backup of my NixOS installation and personal desktop configuration.
 
 <img width="894" height="411" alt="image" src="https://github.com/user-attachments/assets/0ffd7ddc-50b3-491c-903e-04adfa9ce366" />
-<img width="1100" height="700" alt="image" src="https://github.com/user-attachments/assets/7282e620-f96c-4c27-97aa-bd0e53a62eb3" />
-<img width="1100" height="700" alt="image" src="https://github.com/user-attachments/assets/4c943778-1bc0-45cf-8712-fc5456432189" />
+<img width="1125" height="275" alt="image" src="https://github.com/user-attachments/assets/fbbe1094-a6ad-4594-af72-e09fd6039516" />
+<img width="631" height="300" alt="image" src="https://github.com/user-attachments/assets/2a9f3e0f-adff-4aec-8d8f-7f574eca1b90" />
+
 
 Includes:
 - NixOS configuration and flake lock

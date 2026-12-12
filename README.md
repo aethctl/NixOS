@@ -13,7 +13,7 @@
 
   <br><br>
 
-  My personal NixOS configuration fies built for easy readability
+  My personal NixOS configuration fies built for easy readability                                                                                                                                           
    and editing. Comes with Nixcord, Flakes and the Ryoku shell
 
 
